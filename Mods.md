@@ -1,7 +1,3 @@
-# Mods
-
-Browse all available mods. Each entry includes a short description, a link to the original documentation, and any notes specific to this EU Classic setup.
-
 ## Combat
 
 ### bgqueuer
