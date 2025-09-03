@@ -39,9 +39,22 @@ Notes:
 
 ## Mods
 
-See the dedicated index with descriptions and links to each mod:
+See the dedicated index with descriptions and links to each mod: [Mods index](Proxy-Mods)
 
-[Mods index](Proxy-Mods)
+Combat
+- skill-prediction-WIP
+- bgqueuer
+- party-deaths-notifier-classic
+- shinra-meter
+
+QoL
+- Auto-Bank
+- AFKer
+- auto-cutscene
+- fps-utils
+- justspamf-classic
+- simple-vanguard-classic
+- mod-loader-prefs
 
 ## Credits
 
