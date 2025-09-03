@@ -1,11 +1,18 @@
 # TERA Proxy — User Guide
 
-This is a user-focused guide for the hosted proxy and its functional mods.
+This is a user-focused guide for the TERA EU Classic tera-proxy and its functional mods.
 
-- This page focuses on in-game usage. You will connect to the proxy; there is no local setup and you will not access any files.
+## Connecting
+
+Upon launching the game with our most up-to-date launcher, you will be greeted with a selection of different servers, as seen below.
+
+<insert image here>
+
+If you've used Tera Toolbox before, you're familiar with this concept, but each one of these servers in the selection is not a different server, meaning you will still play with your friends under the same server. As seen above, there is the default server that does not use a proxy, and various other servers for each specific region. If you wish to use proxy mods, you must connect to one of the region-specific proxy servers. I suggest connecting to the one closest to you geographically.
 
 ## How to use commands
 
+After connecting to a relay proxy enabled server, you will have access to the mods, and their respective commands. Unlike Toolbox, there is no specific chat in which you type commands in, you may type them in any chat, as below:
 - Type commands directly in chat with a tilde prefix `~`.
 - Example: `~afk` toggles AFKer. Each mod lists its `~` commands below.
 
@@ -25,19 +32,4 @@ Notes:
 - Most mods persist settings automatically when you change them via `~` commands.
 - Preferences are saved by the proxy service; you do not need to manage any files.
 
-## Installed mods overview
-
-Each mod below links to a page with commands, settings, and notes. Only functional user-facing mods are listed.
-
-- AFKer — Prevents AFK logout. See: [AFKer](mods/AFKer.md)
-- Auto-Bank — Auto-merges items to bank/wardrobe/guild bank. See: [Auto-Bank](mods/Auto-Bank.md)
-- auto-cutscene — Auto-skip cutscenes. See: [auto-cutscene](mods/auto-cutscene.md)
-- badgui-fix — Fix admincommand action to use built-in browser. See: [badgui-fix](mods/badgui-fix.md)
-- bgqueuer — Queue for multiple/discontinued battlegrounds. See: [bgqueuer](mods/bgqueuer.md)
-- bugfix (Classic) — Fix selected client bugs. See: [bugfix](mods/bugfix.md)
-- fps-utils — FPS toolbox with GUI. See: [fps-utils](mods/fps-utils.md)
-- party-deaths-notifier-classic — Beams on dead party members. See: [party-deaths-notifier-classic](mods/party-deaths-notifier-classic.md)
-- skill-prediction-WIP — Client-side skill simulation. See: [skill-prediction-WIP](mods/skill-prediction-WIP.md)
-- justspamf-classic — Auto-click certain dialog buttons. See: [justspamf-classic](mods/justspamf-classic.md)
-- simple-vanguard-classic — Auto vanguard quest accepts/completions. See: [simple-vanguard-classic](mods/simple-vanguard-classic.md)
-- mod-loader-prefs — Persist and enforce enabled/disabled mods. See: [mod-loader-prefs](mods/mod-loader-prefs.md)
+<link to the mods page here>
