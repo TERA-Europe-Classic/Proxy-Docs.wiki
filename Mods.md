@@ -63,3 +63,4 @@
 - Manage enable/disable state and persist mod load preferences.
 - Commands: `~mods disable [mod]`, `~mods enable [mod]`, `~mods list`
 - Examples: `~mods disable justspamf-classic`, `~mods enable justspamf-classic`
+- You do not need to interact with this mod directly, using `~proxy load` and `~proxy unload` also interacts with it and ensures your choices are saved.
