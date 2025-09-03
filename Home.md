@@ -10,7 +10,7 @@ Upon launching the game with our most up-to-date launcher, you will be greeted w
 
 If you've used Tera Toolbox before, you're familiar with this concept, you either pick a proxy relay that has toolbox mods enabled, or directly connect to the server without using any toolbox mods.
 - If you wish to play without mods, you pick "Yurian (No Proxy)".
-- If you wish to play with mods, you pick a server closest to your geographical location, for example "Yurian (Europe)".
+- If you wish to play with mods, you pick a relay closest to your geographical location, for example "Yurian (Europe)".
 
 ## How to use commands
 
