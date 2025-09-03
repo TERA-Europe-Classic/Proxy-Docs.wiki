@@ -6,7 +6,7 @@ This is a user-focused guide for the TERA EU Classic tera-proxy and its function
 
 Upon launching the game with our most up-to-date launcher, you will be greeted with a selection of different servers, as seen below.
 
-![Server selection screenshot](TODO-add-screenshot.png)
+[[ https://i.imgur.com/9m1cFrc.png | height = 400px ]]
 
 If you've used Tera Toolbox before, you're familiar with this concept, you either pick a proxy relay that has toolbox mods enabled, or directly connect to the server without using any toolbox mods.
 - If you wish to play without mods, you pick "Yurian (No Proxy)".
