@@ -38,7 +38,7 @@ Notes:
 
 See the dedicated index with descriptions and links to each mod:
 
-[Open the Mods index →](Proxy-Mods.md)
+[[Proxy-Mods.md]]
 
 ## Credits
 
