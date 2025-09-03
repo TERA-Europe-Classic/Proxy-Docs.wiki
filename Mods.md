@@ -15,7 +15,7 @@
 ## skill-prediction-WIP
 
 - Experimental skill prediction to reduce perceived latency.
-- Documentation: [[Skill Prediction]]
+- Documentation: [[Skill Prediction]]. The original creator is unknown, if you wish to be credited for this, reach out!
 - Notes (EU Classic): To allow for greater PvP integrity, this mod is currently only enabled for PvE. This mod is also WIP and under current development.
 
 ## shinra-meter
