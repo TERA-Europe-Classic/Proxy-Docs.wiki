@@ -8,11 +8,14 @@ Upon launching the game with our most up-to-date launcher, you will be greeted w
 
 ![Server selection screenshot](TODO-add-screenshot.png)
 
-If you've used Tera Toolbox before, you're familiar with this concept, but each one of these servers in the selection is not a different server, meaning you will still play with your friends under the same server. As seen above, there is the default server that does not use a proxy, and various other servers for each specific region. If you wish to use proxy mods, you must connect to one of the region-specific proxy servers. I suggest connecting to the one closest to you geographically.
+If you've used Tera Toolbox before, you're familiar with this concept, you either pick a proxy relay that has toolbox mods enabled, or directly connect to the server without using any toolbox mods.
+- If you wish to play without mods, you pick "Yurian (No Proxy)".
+- If you wish to play with mods, you pick a server closest to your geographical location, for example "Yurian (Europe)".
 
 ## How to use commands
 
-After connecting to a relay proxy enabled server, you will have access to the mods, and their respective commands. Unlike Toolbox, there is no specific chat in which you type commands in, you may type them in any chat, as below:
+After connecting to a relay proxy enabled server, you will have access to the mods, and their respective commands. 
+Unlike a typical Toolbox, there is no specific chat in which you must type commands in, instead you may type them in any chat.
 
 - Type commands directly in chat with a tilde prefix `~`.
 - Example: `~afk` toggles AFKer. Each mod lists its `~` commands below.
