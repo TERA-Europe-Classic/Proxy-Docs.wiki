@@ -12,6 +12,8 @@ If you've used Tera Toolbox before, you're familiar with this concept, you eithe
 - If you wish to play without mods, you pick "Yurian (No Proxy)".
 - If you wish to play with mods, you pick a relay closest to your geographical location, for example "Yurian (Europe)".
 
+Note that mods will be disabled by default and you will be required to enable them manually. Details on how to do that are outlined below.
+
 ## How to use commands
 
 After connecting to a relay proxy enabled server, you will have access to the mods, and their respective commands. 
@@ -42,7 +44,7 @@ Notes:
 See the dedicated index with descriptions and links to each mod: [Mods index](Proxy-Mods)
 
 Combat
-- skill-prediction-WIP
+- skill-prediction
 - bgqueuer
 - party-deaths-notifier-classic
 - shinra-meter
