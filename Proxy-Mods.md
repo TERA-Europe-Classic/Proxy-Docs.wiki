@@ -4,7 +4,8 @@
 
 - Queue for multiple or discontinued battlegrounds.
 - [Documentation](https://github.com/titandino/bgqueuer)
-- Notes (EU Classic): For our version, we implement a simple GUI to allow you to queue more easily. Simply use `~qbg` to open the GUI. Visually, the client will say you are only queued for one BG, but in the background, rest assured you are queued for all the ones you selected.
+- Notes (EU Classic): For our version, we implement a simple GUI to allow you to queue more easily. Simply use `~qbg` to open the GUI.
+- Visually, the client will say you are only queued for one BG, but in the background, rest assured you are queued for all the ones you selected.
 
 ## party-deaths-notifier-classic
 
