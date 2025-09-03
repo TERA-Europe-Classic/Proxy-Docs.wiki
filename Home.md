@@ -43,4 +43,5 @@ See the dedicated index with descriptions and links to each mod:
 ## Credits
 
 Huge thanks to the creators of the original tera proxy for the classic server at <https://github.com/justkeepquiet/tera-proxy-server-classic>
+
 Credits for the creators of original mods will be given at each mod page. Some mods may have been slightly modified to work with EU Classic.
