@@ -27,7 +27,7 @@ Unlike a typical Toolbox, there is no specific chat in which you must type comma
 - Proxy management:
   - `~proxy load <mod>` — load a mod
   - `~proxy unload <mod>` — unload a mod
-  - `~mods list` — show currently disabled mods
+  - `~mods list` — show currently enabled/disabled mods
 
 Notes:
 
