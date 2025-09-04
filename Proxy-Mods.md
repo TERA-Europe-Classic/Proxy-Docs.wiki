@@ -7,6 +7,8 @@
 - Notes (EU Classic): For our version, we implement a simple GUI to allow you to queue more easily. Simply use `~qbg` to open the GUI.
 - Visually, the client will say you are only queued for one BG, but in the background, rest assured you are queued for all the ones you selected.
 
+Note: Currently the GUI is bugged. Please use the mod commands to configure the mod.
+
 ## party-deaths-notifier-classic
 
 - Notifies you when party members die and who needs a res.
@@ -48,6 +50,8 @@
 
 - Frame-rate/performance helpers and toggles to reduce stutter.
 - [Documentation](https://github.com/tera-classic-mods/fps-utils)
+
+Note: Currently the GUI is bugged. Please use the mod commands to configure the mod.
 
 ## justspamf-classic
 
