@@ -20,6 +20,8 @@ Note: Currently the GUI is bugged. Please use the mod commands to configure the 
 - Experimental skill prediction to reduce perceived latency.
 - Documentation: [[Skill Prediction]]. The original creator is unknown, if you wish to be credited for this, reach out!
 - Notes (EU Classic): To allow for greater PvP integrity, this mod is currently only enabled for PvE. This mod is also WIP and under current development.
+- Can disable skills via ~sp disable <skillId>
+As a reminder you can find skill-ids on the shinra page (see wiki). You can use the ID of any level of the skill.
 
 ## shinra-meter
 
