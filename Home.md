@@ -25,14 +25,16 @@ Unlike a typical Toolbox, there is no specific chat in which you must type comma
 ## General management commands
 
 - Proxy management:
-  - `~proxy load <mod>` — load a mod
-  - `~proxy unload <mod>` — unload a mod
+  - `~proxy enable <mod>` — enable a mod
+  - `~proxy disable <mod>` — disable a mod
+  - `~proxy enable/disable all` — enable/disable all mods
   - `~mods list` — show currently enabled/disabled mods
 
 Notes:
 
 - `<mod>` must be the exact mod name as listed below (verbatim, not a display/nice name). Examples: `AFKer`, `auto-cutscene`, `mod-loader-prefs`.
-- Disabled mods are automatically kept disabled on future logins until re-enabled.
+- Disabled mods are automatically kept disabled on future logins until re-enabled.<<<
+- SP is enabled by default.
 
 ## Settings and persistence
 
