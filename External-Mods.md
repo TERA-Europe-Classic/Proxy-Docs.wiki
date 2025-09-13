@@ -2,3 +2,4 @@ Due to our recent launcher update, we provide users with access to packet data v
 
 - [Shinra Meter](https://github.com/LukasTD/ShinraMeter/releases)
 - [Tera Packet Viewer](https://github.com/TERA-Europe-Classic/Tera_PacketViewer)
+- [Tera Classic Parser](https://github.com/tsukasaroot/Tera-Classic-Parser)
