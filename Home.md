@@ -25,9 +25,9 @@ Unlike a typical Toolbox, there is no specific chat in which you must type comma
 ## General management commands
 
 - Proxy management:
-  - `~proxy enable <mod>` — enable a mod
-  - `~proxy disable <mod>` — disable a mod
-  - `~proxy enable/disable all` — enable/disable all mods
+  - `~mods enable <mod>` — enable a mod
+  - `~mods disable <mod>` — disable a mod
+  - `~mods enable/disable all` — enable/disable all mods
   - `~mods list` — show currently enabled/disabled mods
 
 Notes:
